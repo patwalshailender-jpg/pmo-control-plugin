@@ -1,6 +1,7 @@
 {
   "name": "pmo-control",
-  "version": "0.1.0",
+  "displayName": "PMO Control",
+  "version": "0.1.1",
   "description": "Working instructions for changing and testing the PMO Control prototype: schedule, earned value, Excel input and output, governance, server and MCP.",
   "author": {
     "name": "PMO Control maintainer"
